@@ -2,7 +2,17 @@
 
 For those who are unfamiliar with Jupyter Lab below I provide some guidelines on what to do after the installation. These include how to open the Jupyter Lab application and run a workflow.
 
-1. Open the Anaconda prompt, type and run the following:
+*If you haven't closed the Anaconda Prompt used for the installation you can skip steps 1 and 2 and start from step 3.
+
+1. Open the Anaconda prompt and activate the virtual environment in which the package was installed. If you followed the installation instructions of the repository's README then just type and run the following:
+        
+        conda activate InteractiveDecisionTrees
+
+2. Create the working directory by typing and running:
+
+        cd [add_working_directory_path]
+
+2. Open the Anaconda prompt, type and run the following:
         
         jupyter lab
 
